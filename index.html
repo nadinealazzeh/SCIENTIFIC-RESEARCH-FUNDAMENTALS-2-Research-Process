@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ملخص تفاعلي للفصل الثاني: عملية البحث العلمي" />
+  <title>ملخص الفصل الثاني | Research Process</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+
+    <a class="brand" href="#home">
+      <span class="brand-mark">R</span>
+      <span>
+        <strong>Research Summary</strong>
+        <small>Chapter 2 · الفصل الثاني</small>
+      </span>
+    </a>
+
+    <div class="top-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="تغيير المظهر">◐</button>
+      <button class="primary-btn" id="quizBtn">اختبار سريع</button>
+    </div>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-head">
+      <p>محتويات الفصل</p>
+      <button class="icon-btn close-btn" id="closeBtn" aria-label="إغلاق القائمة">×</button>
+    </div>
+
+    <nav id="navLinks">
+      <a href="#home" class="active">نظرة عامة</a>
+      <a href="#process">خطوات البحث</a>
+      <a href="#flow">من الموضوع إلى السؤال</a>
+      <a href="#problem">مشكلة البحث</a>
+      <a href="#objectives">الأهداف والأسئلة</a>
+      <a href="#literature">مراجعة الأدبيات</a>
+      <a href="#hypothesis">الفرضيات</a>
+      <a href="#variables">أنواع المتغيرات</a>
+      <a href="#advanced">المتغيرات المتقدمة</a>
+      <a href="#remaining">بقية خطوات البحث</a>
+      <a href="#criteria">البحث الجيد والسيئ</a>
+      <a href="#revision">مراجعة سريعة</a>
+    </nav>
+
+    <div class="progress-card">
+      <div class="progress-label">
+        <span>تقدم القراءة</span>
+        <strong id="progressText">0%</strong>
+      </div>
+      <div class="progress-track"><span id="progressBar"></span></div>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">Research Process & Good Research</span>
+        <h1>عملية <span>البحث العلمي</span></h1>
+        <p>
+          ملخص متكامل للفصل الثاني، يشرح مراحل البحث من تحديد المشكلة وحتى كتابة التقرير،
+          مع توضيح الفرضيات والمتغيرات ومعايير البحث الجيد.
+        </p>
+
+        <div class="hero-actions">
+          <a class="primary-btn" href="#process">ابدأ المراجعة</a>
+          <button class="ghost-btn" id="openSearch">ابحث في الملخص</button>
+        </div>
+
+        <div class="stats">
+          <div><strong>11</strong><span>خطوة بحثية</span></div>
+          <div><strong>5</strong><span>أنواع متغيرات</span></div>
+          <div><strong>3</strong><span>صفات للفرضية</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="center-card">
+          <span>CHAPTER</span>
+          <strong>02</strong>
+          <small>RESEARCH PROCESS</small>
+        </div>
+
+        <span class="float-tag tag-a">Problem</span>
+        <span class="float-tag tag-b">Hypothesis</span>
+        <span class="float-tag tag-c">Variables</span>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="section-heading">
+        <span>01</span>
+        <div>
+          <p class="eyebrow">Research Process</p>
+          <h2>خطوات البحث العلمي</h2>
+        </div>
+      </div>
+
+      <div class="process-list">
+        <article><span>01</span><bdi>Define the Research Problem</bdi><p>تحديد المشكلة والأهداف والأسئلة.</p></article>
+        <article><span>02</span><bdi>Literature Review</bdi><p>مراجعة الدراسات السابقة.</p></article>
+        <article><span>03</span><bdi>Develop Hypotheses</bdi><p>صياغة الفرضيات المتوقعة.</p></article>
+        <article><span>04</span><bdi>Research Design</bdi><p>إعداد الخطة التي سيتم تنفيذ البحث وفقها.</p></article>
+        <article><span>05</span><bdi>Sample Design</bdi><p>اختيار العينة المناسبة.</p></article>
+        <article><span>06</span><bdi>Collect Data</bdi><p>جمع المعلومات المطلوبة.</p></article>
+        <article><span>07</span><bdi>Execute the Project</bdi><p>تطبيق خطة البحث عمليًا.</p></article>
+        <article><span>08</span><bdi>Analyze Data</bdi><p>تنظيم البيانات وتحليلها.</p></article>
+        <article><span>09</span><bdi>Hypothesis Testing</bdi><p>اختبار الفرضيات بالبيانات.</p></article>
+        <article><span>10</span><bdi>Interpretation</bdi><p>تفسير النتائج وتعميمها عند الإمكان.</p></article>
+        <article><span>11</span><bdi>Report Writing</bdi><p>كتابة التقرير النهائي.</p></article>
+      </div>
+    </section>
+
+    <section class="section alt" id="flow">
+      <div class="section-heading">
+        <span>02</span>
+        <div>
+          <p class="eyebrow">From Wide to Specific</p>
+          <h2>من الموضوع العام إلى سؤال البحث</h2>
+        </div>
+      </div>
+
+      <div class="flow-layout">
+        <div class="flow-column">
+          <article>
+            <small>01</small>
+            <bdi>Research Topic</bdi>
+            <h3>موضوع البحث</h3>
+            <p>المجال الواسع الذي يريد الباحث دراسته.</p>
+          </article>
+          <i>↓</i>
+          <article>
+            <small>02</small>
+            <bdi>Research Problem</bdi>
+            <h3>مشكلة البحث</h3>
+            <p>مشكلة محددة داخل الموضوع العام.</p>
+          </article>
+          <i>↓</i>
+          <article>
+            <small>03</small>
+            <bdi>Research Purpose</bdi>
+            <h3>هدف البحث</h3>
+            <p>ما الذي يريد الباحث تحقيقه؟</p>
+          </article>
+          <i>↓</i>
+          <article>
+            <small>04</small>
+            <bdi>Research Question</bdi>
+            <h3>سؤال البحث</h3>
+            <p>السؤال المحدد الذي سيحاول البحث الإجابة عنه.</p>
+          </article>
+        </div>
+
+        <article class="example-card">
+          <span class="example-badge">Example</span>
+          <h3>مثال متكامل</h3>
+          <dl>
+            <div>
+              <dt><bdi>Research Topic</bdi></dt>
+              <dd>الذكاء الاصطناعي في الرعاية الصحية.</dd>
+            </div>
+            <div>
+              <dt><bdi>Research Problem</bdi></dt>
+              <dd>صعوبة تشخيص الأمراض النادرة بدقة.</dd>
+            </div>
+            <div>
+              <dt><bdi>Research Purpose</bdi></dt>
+              <dd>تطوير نموذج تعلم آلة يحسن دقة التشخيص.</dd>
+            </div>
+            <div>
+              <dt><bdi>Research Question</bdi></dt>
+              <dd>ما مدى فعالية النموذج مقارنة بالطرق الحالية؟</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="problem">
+      <div class="section-heading">
+        <span>03</span>
+        <div>
+          <p class="eyebrow">Research Problem</p>
+          <h2>تحديد مشكلة البحث</h2>
+        </div>
+      </div>
+
+      <div class="split-grid">
+        <article class="feature-card accent-card">
+          <bdi>What is a Research Problem?</bdi>
+          <h3>ما هي مشكلة البحث؟</h3>
+          <p>
+            سؤال أو مشكلة أو صعوبة محددة تحتاج إلى دراسة وتحليل، وتمثل الفرق بين
+            الوضع الحالي والوضع المطلوب.
+          </p>
+          <blockquote><bdi>A problem well defined is a problem half solved.</bdi></blockquote>
+        </article>
+
+        <article class="feature-card">
+          <h3>خصائص المشكلة الجيدة</h3>
+          <ul class="check-list">
+            <li><bdi>Clear</bdi><span>واضحة وغير غامضة.</span></li>
+            <li><bdi>Measurable</bdi><span>قابلة للقياس وجمع البيانات.</span></li>
+            <li><bdi>Concise</bdi><span>مختصرة ومباشرة.</span></li>
+            <li><bdi>Specific</bdi><span>محددة وليست واسعة جدًا.</span></li>
+            <li><bdi>Ethical</bdi><span>يمكن دراستها بطريقة أخلاقية.</span></li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="comparison-table problem-example">
+        <div class="table-head">
+          <span>Incorrect</span>
+          <span>Correct</span>
+        </div>
+        <div>
+          <bdi>What are the effects of social media on people?</bdi>
+          <p>عام جدًا؛ لا يحدد المنصة أو الفئة المستهدفة.</p>
+        </div>
+        <div>
+          <bdi>What effect does daily Facebook use have on teenagers?</bdi>
+          <p>يحدد المنصة، معدل الاستخدام، والفئة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="objectives">
+      <div class="section-heading">
+        <span>04</span>
+        <div>
+          <p class="eyebrow">Objectives & Questions</p>
+          <h2>أهداف وأسئلة البحث</h2>
+        </div>
+      </div>
+
+      <div class="two-columns">
+        <article class="list-panel">
+          <div class="panel-title">
+            <span>SMART Objectives</span>
+            <h3>أهداف البحث</h3>
+          </div>
+
+          <p>المشكلة غالبًا واحدة، لكن يمكن أن يكون للبحث عدة أهداف.</p>
+
+          <div class="smart-grid">
+            <div><bdi>S</bdi><span>Specific</span><small>محدد</small></div>
+            <div><bdi>M</bdi><span>Measurable</span><small>قابل للقياس</small></div>
+            <div><bdi>A</bdi><span>Achievable</span><small>قابل للتحقيق</small></div>
+            <div><bdi>R</bdi><span>Relevant</span><small>مرتبط بالبحث</small></div>
+            <div><bdi>T</bdi><span>Time-based</span><small>محدد بزمن</small></div>
+          </div>
+        </article>
+
+        <article class="list-panel">
+          <div class="panel-title">
+            <span>FINER Questions</span>
+            <h3>أسئلة البحث</h3>
+          </div>
+
+          <p>تحدد القضية التي سيركز عليها البحث وترتبط مباشرة بأهدافه.</p>
+
+          <div class="finer-list">
+            <div><bdi>Feasible</bdi><span>قابل للتنفيذ.</span></div>
+            <div><bdi>Interesting</bdi><span>مثير للاهتمام.</span></div>
+            <div><bdi>Novel</bdi><span>يضيف معرفة جديدة.</span></div>
+            <div><bdi>Ethical</bdi><span>أخلاقي.</span></div>
+            <div><bdi>Relevant</bdi><span>ذو قيمة وفائدة.</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="literature">
+      <div class="section-heading">
+        <span>05</span>
+        <div>
+          <p class="eyebrow">Literature Review</p>
+          <h2>مراجعة الدراسات السابقة</h2>
+        </div>
+      </div>
+
+      <div class="split-grid">
+        <article class="feature-card accent-card">
+          <bdi>Literature Review</bdi>
+          <h3>ليست مجرد تلخيص</h3>
+          <p>
+            هي مراجعة للمصادر العلمية المتعلقة بموضوع محدد، بهدف فهم المعرفة الحالية
+            والنظريات والطرق والفجوات البحثية.
+          </p>
+          <div class="keywords">
+            <span>Analyze</span><span>Synthesize</span><span>Evaluate</span>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <h3>الخطوات الأربع</h3>
+          <ol class="number-list">
+            <li>البحث عن الدراسات المناسبة.</li>
+            <li>تقييم المصادر وموثوقيتها.</li>
+            <li>تحديد النقاشات والفجوات.</li>
+            <li>كتابة مراجعة مترابطة ونقدية.</li>
+          </ol>
+        </article>
+      </div>
+
+      <div class="cards-grid compact source-cards">
+        <article class="info-card"><bdi>Peer-reviewed Articles</bdi><h3>مقالات محكّمة</h3><p>من أقوى المصادر الأكاديمية.</p></article>
+        <article class="info-card"><bdi>Academic Books</bdi><h3>كتب أكاديمية</h3><p>كتب علمية متخصصة وموثوقة.</p></article>
+        <article class="info-card"><bdi>Professional Journals</bdi><h3>مجلات مهنية</h3><p>مقالات مرتبطة بالمجال.</p></article>
+        <article class="info-card"><bdi>Government Data</bdi><h3>بيانات حكومية</h3><p>مصادر إحصائية ورسمية.</p></article>
+      </div>
+    </section>
+
+    <section class="section alt" id="hypothesis">
+      <div class="section-heading">
+        <span>06</span>
+        <div>
+          <p class="eyebrow">Developing Hypotheses</p>
+          <h2>صياغة الفرضيات</h2>
+        </div>
+      </div>
+
+      <div class="split-grid">
+        <article class="feature-card">
+          <bdi>Research Hypothesis</bdi>
+          <h3>ما هي الفرضية العلمية؟</h3>
+          <p>
+            عبارة تقدم توقعًا واضحًا لنتيجة البحث أو للعلاقة بين المتغيرات،
+            وتُصاغ بعد مراجعة الدراسات السابقة.
+          </p>
+
+          <div class="hypothesis-example">
+            <small>Example</small>
+            <bdi>Daily irrigation has a positive impact on plant growth.</bdi>
+          </div>
+        </article>
+
+        <article class="feature-card accent-card">
+          <h3>صفات الفرضية الجيدة</h3>
+          <div class="quality-list">
+            <div><span>01</span><bdi>Specificity</bdi><p>تحدد المتغيرات بدقة.</p></div>
+            <div><span>02</span><bdi>Clarity</bdi><p>واضحة في العلاقة والنتيجة.</p></div>
+            <div><span>03</span><bdi>Testability</bdi><p>يمكن إثباتها أو نفيها.</p></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="nullTab">Null vs Alternative</button>
+        <button class="tab" data-tab="directionTab">Direction</button>
+        <button class="tab" data-tab="complexityTab">Simple vs Complex</button>
+      </div>
+
+      <div class="tab-content active" id="nullTab">
+        <div class="comparison-table">
+          <div class="table-head">
+            <span>Null Hypothesis H₀</span>
+            <span>Alternative Hypothesis H₁</span>
+          </div>
+          <div><p>لا توجد علاقة أو تأثير بين المتغيرات.</p></div>
+          <div><p>توجد علاقة أو يوجد تأثير بين المتغيرات.</p></div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="directionTab">
+        <div class="comparison-table">
+          <div class="table-head">
+            <span>Directional</span>
+            <span>Non-directional</span>
+          </div>
+          <div><p>تحدد اتجاه العلاقة: إيجابية أو سلبية.</p></div>
+          <div><p>تذكر وجود العلاقة دون تحديد اتجاهها.</p></div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="complexityTab">
+        <div class="comparison-table">
+          <div class="table-head">
+            <span>Simple</span>
+            <span>Complex</span>
+          </div>
+          <div><p>متغير مستقل واحد ومتغير تابع واحد.</p></div>
+          <div><p>أكثر من متغير مستقل أو تابع.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="variables">
+      <div class="section-heading">
+        <span>07</span>
+        <div>
+          <p class="eyebrow">Variables</p>
+          <h2>المتغير المستقل والتابع</h2>
+        </div>
+      </div>
+
+      <div class="variables-main">
+        <article class="variable-card independent">
+          <div class="variable-icon">IV</div>
+          <bdi>Independent Variable</bdi>
+          <h3>المتغير المستقل</h3>
+          <p>العامل المؤثر أو السبب الذي يتم التحكم به أو تغييره.</p>
+          <small>Time Spent Studying</small>
+        </article>
+
+        <div class="relation-arrow" dir="ltr">
+          <span>H1 +</span>
+          <i>→</i>
+        </div>
+
+        <article class="variable-card dependent">
+          <div class="variable-icon">DV</div>
+          <bdi>Dependent Variable</bdi>
+          <h3>المتغير التابع</h3>
+          <p>النتيجة أو المتغير الذي يتأثر بالمستقل.</p>
+          <small>Test Score</small>
+        </article>
+      </div>
+
+      <div class="relation-examples">
+        <div dir="ltr"><bdi>Enjoyment</bdi><i>→</i><bdi>Continuance Usage</bdi><span>H1 +</span></div>
+        <div dir="ltr"><bdi>Processor Speed</bdi><i>→</i><bdi>Execution Time</bdi><span>H1 −</span></div>
+      </div>
+    </section>
+
+    <section class="section alt" id="advanced">
+      <div class="section-heading">
+        <span>08</span>
+        <div>
+          <p class="eyebrow">Advanced Variables</p>
+          <h2>المتغير المعدّل والوسيط والضابط</h2>
+        </div>
+      </div>
+
+      <div class="cards-grid thirds advanced-cards">
+        <article class="type-card">
+          <bdi>Moderating Variable</bdi>
+          <h3>المتغير المعدّل</h3>
+          <p>يغيّر قوة أو اتجاه العلاقة بين المتغير المستقل والتابع.</p>
+
+          <div class="mini-model moderator" dir="ltr">
+            <span>Exercise</span><i>→</i><span>Stress</span>
+            <small>Social Support</small>
+          </div>
+        </article>
+
+        <article class="type-card">
+          <bdi>Mediating Variable</bdi>
+          <h3>المتغير الوسيط</h3>
+          <p>يفسر كيف أو لماذا ينتقل التأثير من المستقل إلى التابع.</p>
+
+          <div class="mini-model mediator" dir="ltr">
+            <span>Exercise</span><i>→</i><span>Endorphins</span><i>→</i><span>Mood</span>
+          </div>
+        </article>
+
+        <article class="type-card">
+          <bdi>Control Variable</bdi>
+          <h3>المتغير الضابط</h3>
+          <p>متغير قد يؤثر على النتائج، لذلك يتم تثبيته أو التحكم به.</p>
+
+          <div class="control-tags">
+            <span>Age</span><span>Health</span><span>Marital Status</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="difference-box">
+        <div>
+          <bdi>Moderator</bdi>
+          <p>يجيب: متى أو لمن تصبح العلاقة أقوى أو أضعف؟</p>
+        </div>
+        <div>
+          <bdi>Mediator</bdi>
+          <p>يجيب: كيف أو لماذا حدث التأثير؟</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="remaining">
+      <div class="section-heading">
+        <span>09</span>
+        <div>
+          <p class="eyebrow">Remaining Steps</p>
+          <h2>بقية خطوات البحث</h2>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="designTab">Research Design</button>
+        <button class="tab" data-tab="collectTab">Data Collection</button>
+        <button class="tab" data-tab="analysisTab">Data Analysis</button>
+        <button class="tab" data-tab="reportTab">Interpretation & Report</button>
+      </div>
+
+      <div class="tab-content active" id="designTab">
+        <div class="feature-card">
+          <bdi>Research Design</bdi>
+          <h3>تصميم البحث</h3>
+          <p>الخطة التي توضح كيف سيتم جمع البيانات وتحليلها وتنفيذ الدراسة.</p>
+          <div class="keywords">
+            <span>Exploration</span><span>Description</span><span>Diagnosis</span><span>Experimentation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="collectTab">
+        <div class="cards-grid compact">
+          <article class="info-card"><bdi>Observation</bdi><h3>الملاحظة</h3><p>مراقبة السلوك أو الظاهرة مباشرة.</p></article>
+          <article class="info-card"><bdi>Personal Interview</bdi><h3>المقابلة الشخصية</h3><p>الحصول على معلومات تفصيلية.</p></article>
+          <article class="info-card"><bdi>Telephone Interview</bdi><h3>المقابلة الهاتفية</h3><p>طريقة سريعة لجمع البيانات.</p></article>
+          <article class="info-card"><bdi>Questionnaire</bdi><h3>الاستبيان</h3><p>من أكثر أدوات جمع البيانات استخدامًا.</p></article>
+        </div>
+      </div>
+
+      <div class="tab-content" id="analysisTab">
+        <div class="process analysis-process">
+          <div><span>1</span><bdi>Classification</bdi><small>تصنيف البيانات</small></div>
+          <i>←</i>
+          <div><span>2</span><bdi>Coding</bdi><small>ترميز البيانات</small></div>
+          <i>←</i>
+          <div><span>3</span><bdi>Editing</bdi><small>مراجعة البيانات</small></div>
+          <i>←</i>
+          <div><span>4</span><bdi>Tabulation</bdi><small>تنظيمها في جداول</small></div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="reportTab">
+        <div class="three-steps">
+          <article><bdi>Analysis</bdi><h3>تحليل</h3><p>معالجة البيانات والأرقام.</p></article>
+          <i>←</i>
+          <article><bdi>Interpretation</bdi><h3>تفسير</h3><p>شرح معنى النتائج.</p></article>
+          <i>←</i>
+          <article><bdi>Report Writing</bdi><h3>كتابة التقرير</h3><p>عرض النتائج والاستنتاجات.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="criteria">
+      <div class="section-heading">
+        <span>10</span>
+        <div>
+          <p class="eyebrow">Good vs Bad Research</p>
+          <h2>معايير البحث الجيد والسيئ</h2>
+        </div>
+      </div>
+
+      <div class="two-columns">
+        <article class="list-panel good-panel">
+          <div class="panel-title"><span>Good Research</span><h3>البحث الجيد</h3></div>
+          <ul class="simple-list">
+            <li>أهداف واضحة ومحددة.</li>
+            <li>إجراءات ومنهج مناسب.</li>
+            <li>شرح خطوات البحث بالتفصيل.</li>
+            <li>تحليل صحيح وموضوعي.</li>
+            <li>نتائج تعتمد على البيانات.</li>
+            <li>إمكانية تكرار البحث أو تعميم نتائجه.</li>
+            <li>الالتزام بالتوثيق والأخلاقيات.</li>
+          </ul>
+        </article>
+
+        <article class="list-panel bad-panel">
+          <div class="panel-title"><span>Bad Research</span><h3>البحث السيئ</h3></div>
+          <ul class="danger-list">
+            <li><bdi>Plagiarism</bdi><span>السرقة العلمية.</span></li>
+            <li><bdi>Falsifying Data</bdi><span>تزوير أو تغيير البيانات.</span></li>
+            <li><bdi>Misrepresentation</bdi><span>تقديم معلومات مضللة.</span></li>
+            <li><bdi>Bias</bdi><span>السماح للرأي الشخصي بالتأثير.</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="revision">
+      <div class="section-heading">
+        <span>11</span>
+        <div>
+          <p class="eyebrow">Quick Revision</p>
+          <h2>مراجعة سريعة قبل الامتحان</h2>
+        </div>
+      </div>
+
+      <div class="flashcards" id="flashcards">
+        <button class="flashcard">
+          <span>ما الفرق بين Research Problem وResearch Question؟</span>
+          <small>اضغط لإظهار الإجابة</small>
+          <p>المشكلة تصف القضية التي تحتاج للدراسة، أما السؤال فيحدد ما الذي سيجيب عنه البحث.</p>
+        </button>
+
+        <button class="flashcard">
+          <span>ما صفات الفرضية الجيدة؟</span>
+          <small>اضغط لإظهار الإجابة</small>
+          <p><bdi>Specific, Clear, Testable</bdi></p>
+        </button>
+
+        <button class="flashcard">
+          <span>ما الفرق بين Moderator وMediator؟</span>
+          <small>اضغط لإظهار الإجابة</small>
+          <p>المعدّل يغيّر قوة أو اتجاه العلاقة، والوسيط يفسر كيف أو لماذا حدث التأثير.</p>
+        </button>
+
+        <button class="flashcard">
+          <span>ماذا تعني H₀؟</span>
+          <small>اضغط لإظهار الإجابة</small>
+          <p>الفرضية الصفرية: لا توجد علاقة أو تأثير بين المتغيرات.</p>
+        </button>
+
+        <button class="flashcard">
+          <span>ما قاعدة أهداف البحث؟</span>
+          <small>اضغط لإظهار الإجابة</small>
+          <p><bdi>SMART: Specific, Measurable, Achievable, Relevant, Time-based</bdi></p>
+        </button>
+
+        <button class="flashcard">
+          <span>ما قاعدة أسئلة البحث الجيدة؟</span>
+          <small>اضغط لإظهار الإجابة</small>
+          <p><bdi>FINER: Feasible, Interesting, Novel, Ethical, Relevant</bdi></p>
+        </button>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>Chapter 2 Summary</strong>
+        <p>ملخص تفاعلي لعملية البحث العلمي.</p>
+      </div>
+      <a href="#home">العودة للأعلى ↑</a>
+    </footer>
+  </main>
+
+  <dialog id="searchDialog">
+    <form method="dialog" class="dialog-head">
+      <strong>البحث في الملخص</strong>
+      <button aria-label="إغلاق">×</button>
+    </form>
+
+    <input
+      id="searchInput"
+      type="search"
+      placeholder="اكتب مصطلحًا مثل Hypothesis أو المتغير الوسيط..."
+      autocomplete="off"
+    />
+
+    <div id="searchResults" class="search-results">
+      <p>ابدأ بالكتابة لعرض النتائج.</p>
+    </div>
+  </dialog>
+
+  <dialog id="quizDialog">
+    <form method="dialog" class="dialog-head">
+      <strong>اختبار سريع</strong>
+      <button aria-label="إغلاق">×</button>
+    </form>
+
+    <div id="quizContainer"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
